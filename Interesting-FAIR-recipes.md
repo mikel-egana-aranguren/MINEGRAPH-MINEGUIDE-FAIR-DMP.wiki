@@ -7,3 +7,5 @@ https://fairplus.github.io/the-fair-cookbook/content/recipes/reusability/express
 https://fairplus.github.io/the-fair-cookbook/content/recipes/infrastructure/data-catalog-deployment.html
 
 https://fairplus.github.io/the-fair-cookbook/content/recipes/assessing-fairness/fair-assessment-fairevaluator.html
+
+https://fairplus.github.io/the-fair-cookbook/content/recipes/assessing-fairness/fair-assessment-fairshake.html
