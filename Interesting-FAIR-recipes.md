@@ -5,3 +5,5 @@ https://fairplus.github.io/the-fair-cookbook/content/recipes/interoperability/co
 https://fairplus.github.io/the-fair-cookbook/content/recipes/reusability/expressing-data-use.html
 
 https://fairplus.github.io/the-fair-cookbook/content/recipes/infrastructure/data-catalog-deployment.html
+
+https://fairplus.github.io/the-fair-cookbook/content/recipes/assessing-fairness/fair-assessment-fairevaluator.html
